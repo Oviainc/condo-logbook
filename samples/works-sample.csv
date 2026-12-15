@@ -1,0 +1,11 @@
+work_id,building_id,date,category,description,cost,contractor,invoice_ref,warranty_expiry
+W-001,B-01,2024-03-12,inspection,Annual fire alarm inspection,850,Alarmes Fictives inc.,INV-2024-031,
+W-002,B-01,2024-06-20,maintenance,Garage door spring replacement,1240.50,Portes Modèles ltee,INV-2024-118,2026-06-20
+W-003,B-01,2025-05-08,repair,"Roof membrane patch, north slope",6850,Toitures Exemples,INV-2025-204,2027-05-08
+W-004,B-01,2026-02-17,maintenance,Elevator quarterly maintenance,975.25,Ascenseurs Demo,INV-2026-045,
+W-005,B-01,2026-09-30,major,"Parking slab waterproofing, phase 1",48200,Beton Modele inc.,INV-2026-311,2031-09-30
+W-101,B-02,2023-11-02,inspection,Building envelope inspection,3200,Inspection Fictive,INV-2023-087,
+W-102,B-02,2025-08-19,major,Boiler replacement,96500,Chauffage Modele,INV-2025-512,2030-08-19
+W-103,B-02,2026-06-11,repair,Intercom system repair,2130.75,Communications Demo,INV-2026-190,
+W-201,B-03,2025-04-22,maintenance,Common area painting,1450,Peinture Exemple,INV-2025-033,
+W-202,B-03,2026-10-03,landscaping,Garden bed renewal,600,Jardin Fictif,INV-2026-077,

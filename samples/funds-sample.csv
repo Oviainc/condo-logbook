@@ -1,0 +1,17 @@
+building_id,fund_type,date,kind,amount
+B-01,reserve,2023-05-01,contribution,18000
+B-01,reserve,2024-05-01,contribution,18500
+B-01,reserve,2025-05-01,contribution,19000
+B-01,reserve,2026-05-01,contribution,19500
+B-01,reserve,2026-10-15,expenditure,48200
+B-01,contingency,2023-05-01,contribution,2400
+B-01,contingency,2024-05-01,contribution,2400
+B-01,contingency,2025-05-01,contribution,2400
+B-01,contingency,2026-05-01,contribution,2400
+B-01,contingency,2026-01-20,expenditure,1320
+B-02,reserve,2021-03-01,contribution,42000
+B-02,reserve,2022-03-01,contribution,43000
+B-02,reserve,2023-03-01,contribution,44000
+B-02,reserve,2025-09-05,expenditure,96500
+B-02,contingency,2022-03-01,contribution,9600
+B-02,contingency,2024-03-01,contribution,9600
