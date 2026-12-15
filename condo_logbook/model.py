@@ -303,8 +303,7 @@ def _study_from_entry(building_id: str, entry: dict) -> StudyConfig:
     )
 
 
-def _load_csv(path: Path, required: list[str],
-              label: str) -> list[dict]:
+def _load_csv(path: Path, required: list[str]) -> list[dict]:
     with open(path, newline="", encoding="utf-8-sig") as fh:
         reader = csv.DictReader(fh)
         missing = [c for c in required
@@ -317,19 +316,19 @@ def _load_csv(path: Path, required: list[str],
 
 
 def load_buildings(path: Path) -> list[Building]:
-    rows = _load_csv(path, BUILDING_COLUMNS, "buildings")
+    rows = _load_csv(path, BUILDING_COLUMNS)
     return [building_from_row(row, i + 1)
             for i, row in enumerate(rows)]
 
 
 def load_works(path: Path) -> list[Work]:
-    rows = _load_csv(path, WORK_COLUMNS, "works")
+    rows = _load_csv(path, WORK_COLUMNS)
     return [work_from_row(row, i + 1)
             for i, row in enumerate(rows)]
 
 
 def load_funds(path: Path) -> list[FundRecord]:
-    rows = _load_csv(path, FUND_COLUMNS, "funds")
+    rows = _load_csv(path, FUND_COLUMNS)
     return [fund_from_row(row, i + 1)
             for i, row in enumerate(rows)]
 
@@ -352,7 +351,7 @@ def load_studies(path: Path) -> dict[str, StudyConfig]:
                              f"studies JSON")
         return {key: _study_from_entry(key, entry)
                 for key, entry in entries.items() if key}
-    rows = _load_csv(path, STUDY_COLUMNS, "studies")
+    rows = _load_csv(path, STUDY_COLUMNS)
     studies: dict[str, StudyConfig] = {}
     for row in rows:
         entry = _study_from_entry(row.get("building_id"), row)

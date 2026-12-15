@@ -1,5 +1,4 @@
-"""Condo Logbook: Carnet de Copropriete Tenu (IDEA #51 in
-the OVIA income-ideas programme).
+"""Condo Logbook: Carnet de Copropriété Tenu.
 
 Reads a manager book of condominium syndicates: a buildings
 file, a works file, a funds file and a per-building studies

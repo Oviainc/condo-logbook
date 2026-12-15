@@ -4,7 +4,7 @@
 
 A condominium maintenance-logbook, reserve-fund study and
 sale-attestation register for condo syndicates and their
-managers (IDEA #51 in the OVIA income-ideas programme). A
+managers. A
 syndicate's statutory memory, the maintenance logbook, the
 periodic reserve-fund study and the attestation every unit
 sale turns on, is kept today, where it is kept at all, in

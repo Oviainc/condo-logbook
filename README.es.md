@@ -4,8 +4,7 @@
 
 Un registro de libro de mantenimiento de condominios,
 estudio del fondo de reserva y atestación de venta para
-sindicatos de copropiedad y sus administradores (idea
-n.º 51 del programa de ideas de ingresos de OVIA). La
+sindicatos de copropiedad y sus administradores. La
 memoria oficial de un sindicato, el libro de
 mantenimiento, el estudio periódico del fondo de reserva
 y la atestación de la que depende cada venta de una

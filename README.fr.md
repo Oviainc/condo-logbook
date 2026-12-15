@@ -4,8 +4,7 @@
 
 Un registre de carnet d'entretien de copropriété, d'étude
 du fonds de prévoyance et d'attestation de vente pour les
-syndicats de copropriété et leurs gestionnaires (idée
-no 51 du programme d'idées de revenus d'OVIA). La mémoire
+syndicats de copropriété et leurs gestionnaires. La mémoire
 officielle d'un syndicat, le carnet d'entretien, l'étude
 périodique du fonds de prévoyance et l'attestation dont
 dépend chaque vente d'unité, est conservée aujourd'hui,
